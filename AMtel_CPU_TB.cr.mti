@@ -1,0 +1,36 @@
+C:/Users/tamma/OneDrive/Desktop/ADD1/AMtel_CPU/AMtel_CPU/arithmetic_logic_unit.sv {1 {vlog -work work -sv -stats=none C:/Users/tamma/OneDrive/Desktop/ADD1/AMtel_CPU/AMtel_CPU/arithmetic_logic_unit.sv
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module arithmetic_logic_unit
+
+Top level modules:
+	arithmetic_logic_unit
+
+} {} {}} C:/Users/tamma/OneDrive/Desktop/ADD1/AMtel_CPU/AMtel_CPU/AMtel_CPU_TB.sv {1 {vlog -work work -sv -stats=none C:/Users/tamma/OneDrive/Desktop/ADD1/AMtel_CPU/AMtel_CPU/AMtel_CPU_TB.sv
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module AMtel_CPU_TB
+
+Top level modules:
+	AMtel_CPU_TB
+
+} {} {}} C:/Users/tamma/OneDrive/Desktop/ADD1/AMtel_CPU/AMtel_CPU/mux41.sv {1 {vlog -work work -sv -stats=none C:/Users/tamma/OneDrive/Desktop/ADD1/AMtel_CPU/AMtel_CPU/mux41.sv
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module mux41
+
+Top level modules:
+	mux41
+
+} {} {}} C:/Users/tamma/OneDrive/Desktop/ADD1/AMtel_CPU/AMtel_CPU/cpu_controlunit.sv {1 {vlog -work work -sv -stats=none C:/Users/tamma/OneDrive/Desktop/ADD1/AMtel_CPU/AMtel_CPU/cpu_controlunit.sv
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module cpu_controlunit
+
+Top level modules:
+	cpu_controlunit
+
+} {} {}} C:/Users/tamma/OneDrive/Desktop/ADD1/AMtel_CPU/AMtel_CPU/dff8.sv {1 {vlog -work work -sv -stats=none C:/Users/tamma/OneDrive/Desktop/ADD1/AMtel_CPU/AMtel_CPU/dff8.sv
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module dff8
+
+Top level modules:
+	dff8
+
+} {} {}}
